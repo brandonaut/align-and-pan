@@ -1,0 +1,47 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "cargo@latest": {
+      "last_modified": "2026-12-10T05:00:50Z",
+      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#cargo",
+      "source": "devbox-search",
+      "version": "1.99.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xnakyha0b68wlfyrq1n02b32dsgsvg86-cargo-1.99.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/xnakyha0b68wlfyrq1n02b32dsgsvg86-cargo-1.99.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1sizh28w89adzfxj33c5zaxk6p3373ar-cargo-1.99.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1sizh28w89adzfxj33c5zaxk6p3373ar-cargo-1.99.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-11-13T07:26:56Z",
+      "resolved": "github:NixOS/nixpkgs/e126e9e73c335158ff8279ac14d5f4afec153716?lastModified=1794554816&narHash=sha256-PqJ89Z%2FqwQa2fB2C0j%2FGjiviARAtBzVPDUxnbIY6EPA%3D"
+    }
+  }
+}
